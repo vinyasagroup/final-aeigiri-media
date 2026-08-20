@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply font-sans text-neutral-800 bg-background;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.45 !important;
+    padding-top: 2px;
+    padding-bottom: 2px;
+  }
+}
+
+@layer components {
+  .section-header {
+    @apply text-xl md:text-2xl font-bold text-neutral-800 mb-3 pb-2 border-b-2 border-primary-500;
+  }
+
+  .article-card {
+    @apply bg-white border border-neutral-200 rounded-lg shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  .tap-target {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 430px) {
+  .article-card {
+    @apply p-0;
+  }
+}
+
+nextjs-portal,
+div[class*="nextjs-toast"],
+[toast-error] {
+  display: none !important;
+}

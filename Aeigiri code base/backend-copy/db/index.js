@@ -1,0 +1,7 @@
+import { drizzle } from 'drizzle-orm/node-postgres';
+import pool from '../services/database.js';
+import * as schema from './schema.js';
+
+const db = drizzle(pool, { schema });
+
+export { db };
